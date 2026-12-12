@@ -1,0 +1,22 @@
+<section id="actividades" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Nuestras Actividades</h2>
+    <div class="row g-4">
+      <!-- Bucle para crear una tarjeta por cada actividad -->
+      @for (act of actividades; track act.id) {
+        <div class="col-12 col-md-6 col-lg-4">
+          <!-- Llamamos al componente hijo y le pasamos los datos -->
+          <app-activity-card
+            [nombre]="act.nombre"
+            [descripcion]="act.descripcion"
+            [imagen]="act.imagen"
+            [precio]="act.precio"
+          >
+          </app-activity-card>
+        </div>
+      } @empty {
+        <p class="text-center">No hay actividades disponibles.</p>
+      }
+    </div>
+  </div>
+</section>
