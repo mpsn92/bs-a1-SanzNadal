@@ -1,0 +1,25 @@
+<section id="horarios" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Horarios Semanales</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-hover text-center align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Día</th>
+            <th>Hora</th>
+            <th>Actividad</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (horario of horarios; track horario.dia) {
+            <tr>
+              <td>{{ horario.dia }}</td>
+              <td>{{ horario.hora }}</td>
+              <td>{{ horario.actividad }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
