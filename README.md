@@ -2,9 +2,9 @@
 
 Página web informativa para un club deportivo desarrollada con **Angular** (Standalone Components) y **Bootstrap 5**. Incluye menú de navegación con desplegable, cabecera de bienvenida (Hero), catálogo de actividades generado con `@for`, tabla de horarios semanales, equipo de monitores y un acordeón de preguntas frecuentes.
 
-**Autor/a:** [Tu Nombre y Apellidos]
-**Asignatura:** [Nombre de la asignatura]
-**Curso:** [Curso académico]
+**Autor/a:** Mari Paz Sanz Nadal
+**Asignatura:** Diseño de interfaces
+**Curso:** DAW
 **Código del ejercicio:** BS-A1
 
 ---
